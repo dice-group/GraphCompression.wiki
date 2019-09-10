@@ -2,24 +2,11 @@
 
 | Bytes\Bits   |      4      |      8      |
 |----------:|:-------------:|:-------------:|
-| 1 |   |   |
-| 2 |   |   |
-| 3 |   |   |
-| 4 |   |   |
-| 5 |   |   |
-| 6 |   |   |
-| 7 |   |   |
-| 8 |   |   |
-| 9 |   |   |
-| 10 |   |   |
-| 11 |   |   |
-| 1 |   |   |
-| 1 |   |   |
-| 1 |   |   |
-| 1 |   |   |
-| 1 |   |   |
-| 1 |   |   |
-| 1 |   |   |
-| 1 |   |   |
-| 1 |   |   |
-| 1 |   |   |
+| 1 | Non Terminal Index [INT] |   |
+| 5 | external Index 1  |  external Index 2  |
+| 6 | Edge Index 1 [INT]   |  .. |
+| 10 | Edge Index 2 [INT]   |  .. |
+| 15 | Size of Internals X  [INT] | ..  |
+| 19 |  Internal Data: Internal Index1 [INT](, Internal Index2 [INT]) | ..  |
+| ... |  .. | ..  |
+| X+18 | ..  |  .. |

@@ -2,7 +2,7 @@
 
 | Bytes\Bits   |      4      |      8      |
 |----------:|:-------------:|:-------------:|
-| 1 | Non Terminal Index [INT] |   |
+| 1 | Non Terminal Index [INT] | ..  |
 | 5 | external Index 1  |  external Index 2  |
 | 6 | Edge Index 1 [INT]   |  .. |
 | 10 | Edge Index 2 [INT]   |  .. |

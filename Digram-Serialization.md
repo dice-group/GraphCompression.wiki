@@ -1,1 +1,1 @@
-[![digram-ser.png](https://i.postimg.cc/ZnxMS8JW/digram-ser.png)](https://postimg.cc/GT9QPs8R)
+[![digram-ser.png](https://i.postimg.cc/Ssy9PC1T/digram-ser.png)](https://postimg.cc/67mT22Xn)

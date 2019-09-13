@@ -1,17 +1,17 @@
-[![digram-ser.png](https://i.postimg.cc/rsnTCX7y/digram-ser.png)](https://postimg.cc/JHkSMg1S)
+[![digram-ser.png](https://i.postimg.cc/c1FNxCM5/digram-ser.png)](https://postimg.cc/Cdn2JF2j)
 
-To serialize several Digrams we simply add the serialized Digrams to each other, due to the fact that we know the size of the internal data of each digram, hence er know when one Digram ends and when one begins.
+To serialize several Digrams we simply add the serialized Digrams to each other..
 
 ### External Index
 
-An external index has basically 4 bits, we do need only 3 exploiting the fact that we only have 1 or 2 external indexes
+An external index has 2 bits, as we exploit the fact that we only have 1 or 2 external indexes
 The indexes are one of [1,2,3,4] which can be represented as: 
-- 1: `001`
-- 2: `010`
-- 3: `011`
-- 4: `100`
+- 1: `00`
+- 2: `01`
+- 3: `10`
+- 4: `11`
 
-In the case that we only have one external Index, external Index 2 will be set to 0.
+In the case that we only have one external Index, external Index 2 will be set to the same as external 1.
 
 ### Improvment
 

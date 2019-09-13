@@ -1,6 +1,24 @@
 [![digram-ser.png](https://i.postimg.cc/c1FNxCM5/digram-ser.png)](https://postimg.cc/Cdn2JF2j)
 
-To serialize several Digrams we simply add the serialized Digrams to each other..
+To serialize several Digrams we simply add the serialized Digrams to each other. 
+
+### Complement of Edge Label Index 1 
+To set the start of a digram, we simply use the complement of the first edge label index.
+Hence to seperate two digrams, we can search for the next Integer with the leading bit. This is then the next ELI1 and the start of the next digram, thus setting the boundaries of the internals.
+
+### IAS
+IAS is the Internal Array Size Flag which represents if the Digram has two or one internals. 
+- `0` for 1 Internal Node
+- `1` for 2 Internal Nodes
+
+### Size Flag
+The size flag represents the Number Class of the internals, if the internals are all smaller than the Maximum amount possible using a short, it would be a waste of space to save them as Integers. 
+So the internals will be saved in the lowest number class all of them can be contained in. 
+
+- `00` for byte
+- `01` for short
+- `10` for integer
+- `11` for long 
 
 ### External Index
 
@@ -12,8 +30,3 @@ The indexes are one of [1,2,3,4] which can be represented as:
 - 4: `11`
 
 In the case that we only have one external Index, external Index 2 will be set to the same as external 1.
-
-### Improvment
-
-- Use the fact that positive Integers start with a 0 bit. We could simply set the first bit of external Index1 to 1 as we only need 3 bits per external Index. Thus using a xor we can check if we got another internal index integer or the external indexes. This would save `4 bytes * |Digrams|`
-- if we save the Digrams sorted using the non terminal, we do not need to save the NT at all, as we can simply reverse it by the index it is saved. thus the first digram has the nt of 'a' the second one the nt of 'b' and so on

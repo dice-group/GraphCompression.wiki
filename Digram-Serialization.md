@@ -30,3 +30,7 @@ The indexes are one of [1,2,3,4] which can be represented as:
 - 4: `11`
 
 In the case that we only have one external Index, external Index 2 will be set to the same as external 1.
+
+## compression rate
+In the following graph the compression ratio of this method in comparison to saving the Digram Occurences naively as a 24 byte object (`N1 E1 N2 N_3 E2 N4`) is shown
+[![digram-ratio.png](https://i.postimg.cc/xTbJMwCY/digram-ratio.png)](https://postimg.cc/1fs3ZYwY)

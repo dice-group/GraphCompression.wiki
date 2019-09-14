@@ -41,6 +41,13 @@ In the following graph the compression ratio of this method in comparison to sav
 A digram where the first node is an external and the last node, with the edges named `:p1` and `:p2` and their indexes `1` and `2` has the following occurences: 
 `:n1 :p1 :n2 ; :p2 :n3`, `:n4 :p1 :n5 ; :p2 :n6` 
 will be saved as signed values (using | for seperation, spaces are only for representation of bytes wont be saved )
+
 `-1|2|-125|2|5`
+
 or as bits
+
 `11111111 11111111 11111111 11111111|00000000 00000000 00000000 00000010|10000011|00000010|00000101`
+
+or as hex
+
+`FF FF FF FF 00 00 00 02 83 02 05`
